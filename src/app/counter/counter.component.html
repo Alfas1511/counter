@@ -1,0 +1,22 @@
+<div class="counter-container">
+  <h2>Counter : {{ counter }}</h2>
+  <button (click)="increment()" class="action-btns" id="increment-btn">
+    Increment
+  </button>
+  <button (click)="decrement()" class="action-btns" id="decrement-btn">
+    Decrement
+  </button>
+  <button (click)="reset()" class="action-btns" id="reset-btn">Reset</button>
+
+  <div id="status-container" [ngSwitch]="getCounterStatus()">
+    <p *ngSwitchCase="'positive'">
+      The counter is <span [ngStyle]="{ color: 'green' }">positive</span>
+    </p>
+    <p *ngSwitchCase="'neutral'">
+      The counter is <span [ngStyle]="{ color: 'blue' }">neutral</span>
+    </p>
+    <p *ngSwitchCase="'negative'">
+      The counter is <span [ngStyle]="{ color: 'red' }">negative</span>
+    </p>
+  </div>
+</div>

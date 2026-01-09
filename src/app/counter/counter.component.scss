@@ -1,0 +1,62 @@
+.counter-container {
+  text-align: center;
+  margin: 50px auto;
+  background-color: #ddd;
+  border-radius: 15px;
+  border: 1px solid #f9f9f9;
+  max-width: 400px;
+  box-shadow: 0 4px px rgba(0, 0, 0, 0.1);
+  padding: 50px 0px;
+  position: relative;
+}
+
+h1 {
+  font-size: 2em;
+}
+
+.action-btns {
+  padding: 10px 20px;
+  font-size: 1em;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  color: #ffff;
+  font-weight: 900;
+}
+
+#increment-btn {
+  background-color: rgb(51, 85, 1);
+}
+
+#increment-btn:hover {
+  background-color: rgb(108, 177, 5);
+}
+
+#decrement-btn {
+  background-color: rgb(156, 3, 3);
+}
+
+#decrement-btn:hover {
+  background-color: rgb(243, 106, 106);
+}
+
+#reset-btn {
+  display: block;
+  margin: 0px auto;
+  background-color: rgb(5, 5, 160);
+}
+
+#reset-btn:hover {
+  background-color: rgb(122, 122, 223);
+}
+
+#status-container {
+  font-weight: 600;
+  position: absolute;
+  width: 100%;
+}
+span{
+  text-transform: capitalize;
+  background-color: beige;
+  padding: 3px 5px;
+}
